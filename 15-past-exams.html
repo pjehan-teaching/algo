@@ -17,6 +17,57 @@
     </section>
 
     <section>
+        <h3>2026 (partie 1)</h3>
+        <p>
+            Un <strong>codage affine</strong> utilise une clé (a ; b) avec 1 ⩽ a ⩽ 25 et 0 ⩽ b ⩽ 25.
+            Une clé est <strong>acceptable</strong> si et seulement si l’entier a est premier avec 26.
+            Il n’y a pas de condition sur b (donc 26 choix possibles pour b).
+        </p>
+        <p>
+            Compléter les lignes 3, 4 et 5 de la fonction <code>nbCles()</code> qui renvoie le nombre de clés (a ; b)
+            acceptables. La fonction <code>pgcd(u, v)</code> renvoie le plus grand diviseur commun des entiers u et v.
+        </p>
+        <pre><code><b>Fonction</b> nbCles()
+    nb ← 0
+    <b>Pour</b> a allant de 1 à ... <b>Faire</b>
+        <b>Si</b> pgcd(a, 26) = ... <b>Alors</b>
+            nb ← ...
+        <b>Fin de Si</b>
+    <b>Fin de Pour</b>
+    <b>Renvoyer</b> nb × 26</code></pre>
+        <a href="assets/files/bts-sio-2026.pdf">
+            Télécharger l'épreuve complète
+        </a>
+    </section>
+
+    <section>
+        <h3>2026 (partie 2)</h3>
+        <p>
+            La fonction <code>inverse(a)</code> ci-dessous renvoie le plus petit entier c compris entre 0 et 25 tel que
+            ac ≡ 1 [26]. La fonction <code>reste(u, n)</code> renvoie le reste de la division euclidienne d’un entier
+            naturel u par un entier naturel non nul n.
+        </p>
+        <pre><code><b>Fonction</b> inverse(a)
+    c ← 1
+    <b>Tant que</b> reste(a × c, 26) ... <b>Faire</b>
+        c ← c + 1
+    <b>Renvoyer</b> ...</code></pre>
+        <ol type="a">
+            <li>
+                Compléter les lignes 3 et 5 de la fonction <code>inverse</code>.
+            </li>
+            <li>
+                Déterminer l’entier renvoyé par <code>inverse(9)</code>.
+            </li>
+        </ol>
+        <p class="center">
+            <a href="assets/files/bts-sio-2026.pdf">
+                Télécharger l'épreuve complète
+            </a>
+        </p>
+    </section>
+
+    <section>
         <h3>2025 (partie 1)</h3>
         <p>
             Pour calculer le reste de la division euclidienne d’un entier N par 26, il suffit de soustraire 26 à N
